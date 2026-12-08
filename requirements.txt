@@ -1,0 +1,9 @@
+pandas
+requests
+sqlalchemy
+pymysql
+python-dotenv
+streamlit
+plotly
+pytest
+jupyter
