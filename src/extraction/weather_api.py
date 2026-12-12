@@ -13,7 +13,7 @@ def fetch_weather(lat, lon, city, past_days=7):
     params = {
         "latitude": lat,
         "longitude": lon,
-        "hourly": "temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m",
+        "hourly": "temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,apparent_temperature,visibility",
         "past_days": past_days,
         "timezone": "Asia/Kolkata",
     }
