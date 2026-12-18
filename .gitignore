@@ -7,5 +7,6 @@ data/raw/
 data/processed/
 .vscode/
 pipeline.log
+powerbi/climate_combined.csv
 
 
