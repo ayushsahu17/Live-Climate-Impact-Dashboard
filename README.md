@@ -14,7 +14,12 @@ An end-to-end data project that pulls hourly **weather** and **air quality** dat
 
 **Streamlit dashboard**
 
-![Streamlit dashboard](docs/streamlit_dashboard.png)
+![Streamlit dashboard](docs/Streamlite_dashboard1.png)
+
+![Streamlit dashboard](docs/Streamlite_dashboard2.png)
+
+![Streamlit dashboard](docs/Streamlite_dashboard3.png)
+
 
 ## What it answers
 
